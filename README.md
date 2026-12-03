@@ -5,11 +5,13 @@
 
 # Dhushyanth C
 
-### Backend-Focused Software Engineer | Full-Stack Developer | AI Integration
+### Backend Engineer | AI/ML Engineer
 
-I build backend systems, scalable infrastructure, and AI-powered applications. I enjoy solving problems, understanding systems under the hood, and turning ideas into reliable software.
+I build backend systems, distributed applications, and AI-powered solutions. My work focuses on reliable APIs, event-driven architecture, intelligent automation, and machine learning systems.
 
-[GitHub](https://github.com/Dhushyanthc) · [LinkedIn](https://www.linkedin.com/in/dhushyanth-c-163ba1297/) · [Email](mailto:dhushyanthc005@gmail.com)
+<a href="https://github.com/Dhushyanthc">GitHub</a> ·
+<a href="https://www.linkedin.com/in/dhushyanth-c-163ba1297/">LinkedIn</a> ·
+<a href="mailto:dhushyanthc005@gmail.com">Email</a>
 
 B.E. Information Science and Engineering · DSCE Bengaluru · CGPA 9.15/10 · Class of 2027
 
@@ -17,125 +19,181 @@ B.E. Information Science and Engineering · DSCE Bengaluru · CGPA 9.15/10 · Cl
 
 ---
 
-### What I'm focused on
+### What I Work On
 
-I enjoy working beyond the surface level of software: designing APIs, understanding data flow, handling failures, optimizing queries, and building systems that remain reliable as they grow.
+**Backend Engineering**
 
-My interests include backend engineering, system design, event-driven architecture, distributed processing, AI-powered developer tools, and algorithmic problem-solving.
+- Designing REST APIs, backend services, and scalable application architectures.
+- Building event-driven systems and reliable asynchronous processing pipelines.
+- Working with relational databases, caching, and data consistency.
+- Implementing authentication, integrations, and production workflows.
+- Containerization, cloud deployment, and CI/CD automation.
+
+**AI/ML Engineering**
+
+- Building Retrieval-Augmented Generation (RAG) applications.
+- Developing LLM-powered applications and AI agents.
+- Implementing hybrid search, retrieval pipelines, and intelligent query routing.
+- Applying machine learning to anomaly detection and predictive analysis.
+- Integrating and serving ML models through backend APIs.
 
 ---
 
-### Selected work
+### Selected Projects
 
-**[Event Feed Engine](https://github.com/Dhushyanthc/event-feed-engine) — scalable, event-driven backend**
+**[Event Feed Engine](https://github.com/Dhushyanthc/event-feed-engine) — Distributed Backend System**
 
-A social-feed backend built in Go that precomputes user timelines when events are created, keeping feed retrieval fast as follower counts grow.
+A Go-based social-feed backend that precomputes user timelines when events are created, enabling efficient feed retrieval as follower counts grow.
 
 - Implemented fan-out-on-write using Go, PostgreSQL, and Redis.
-- Used PostgreSQL as a durable event queue with a transactional outbox, worker pools, and a dead-letter queue.
+- Used PostgreSQL transactional outbox for reliable event processing.
+- Implemented worker pools and a dead-letter queue for asynchronous processing.
 - Optimized timeline retrieval using Redis sorted sets.
 - Deployed on AWS EC2 behind Nginx with Docker and GitHub Actions CI/CD.
 
 `Go` · `PostgreSQL` · `Redis` · `Docker` · `AWS` · `Nginx`
 
-**[Codebase Intelligence Engine](https://github.com/Dhushyanthc/codebase-intelligence) — natural-language codebase search**
+**[Codebase Intelligence Engine](https://github.com/Dhushyanthc/codebase-intelligence) — RAG & AI Engineering**
 
-A developer tool that answers questions about GitHub repositories with file-level and line-level citations.
+A developer tool that answers natural-language questions about GitHub repositories with file-level and line-level citations.
 
 - Combined dense vector search and BM25 keyword retrieval using Reciprocal Rank Fusion.
 - Implemented syntax-aware code chunking at function and class boundaries.
-- Built a query router that bypasses LLM calls for approximately 70% of requests, reducing routing latency from 2.4 seconds to under 10 milliseconds.
+- Built a query router that bypasses LLM calls for approximately 70% of requests.
+- Reduced routing latency from 2.4 seconds to under 10 milliseconds.
 
 `Python` · `FastAPI` · `LangGraph` · `ChromaDB` · `React` · `TypeScript`
 
-**[Khaleezi](https://khaleezi.com) — full-stack e-commerce platform**
+**[AI-Powered Astronaut Health Monitoring](https://github.com/Dhushyanthc/astronaut_space_health) — Applied Machine Learning**
 
-A live e-commerce platform built and deployed for a paying client, supporting a catalog of over 100 SKUs.
-
-- Built the React frontend and Node.js REST API with OTP authentication and Razorpay payment integration.
-- Designed product data models and an admin dashboard for order fulfillment.
-- Integrated an LLM-powered product description generator with SKU-aware prompting.
-- Continue maintaining the deployed application and improving its functionality.
-
-`React` · `Node.js` · `Express.js` · `MongoDB` · `Razorpay` · `REST APIs`
-
-**[AI Code Review Agent](https://github.com/Dhushyanthc/ai-code-reviewer) — automated pull request reviews**
-
-A backend service that processes GitHub pull-request webhooks and posts severity-classified review comments.
-
-- Built webhook endpoints using FastAPI and GitHub Webhooks.
-- Implemented HMAC-SHA256 signature verification to protect against spoofed requests.
-- Automated code review generation using the Gemini API.
-
-`Python` · `FastAPI` · `GitHub Webhooks` · `Gemini API`
-
-**[AI-Powered Astronaut Health Monitoring](https://github.com/Dhushyanthc/astronaut_space_health) — IEEE-published research**
-
-An AI-enabled health monitoring system for analyzing physiological data, detecting anomalies, and supporting predictive health-risk analysis.
+An AI-enabled health monitoring system that analyses physiological data, detects abnormal patterns, and generates health alerts.
 
 - Processed more than 49,000 records and engineered 68 features for machine learning.
-- Integrated XGBoost inference and Isolation Forest anomaly detection.
-- Developed a full-stack platform for physiological data visualization and automated alerts.
-- Published at the 5th IEEE ICTBIG 2025.
+- Integrated XGBoost for predictive analysis and Isolation Forest for anomaly detection.
+- Served both models through FastAPI behind a Node.js gateway.
+- Developed a React dashboard for physiological data visualization and live alerts.
+- Research presented at the 5th IEEE ICTBIG 2025.
 
 [IEEE Publication](https://doi.org/10.1109/ICTIBG68706.2025.11323855)
 
-`Python` · `XGBoost` · `Isolation Forest` · `FastAPI` · `React`
+`Python` · `XGBoost` · `Isolation Forest` · `FastAPI` · `Node.js` · `React`
+
+**[AI Code Review Agent](https://github.com/Dhushyanthc/ai-code-reviewer) — LLM & Backend Engineering**
+
+An automated code review service that analyses GitHub pull requests and posts severity-classified feedback to help developers identify potential issues.
+
+- Built an event-driven backend using FastAPI and GitHub Webhooks.
+- Integrated Gemini API to generate automated code review comments.
+- Implemented HMAC-SHA256 signature verification to prevent spoofed webhook requests.
+- Automated the pull-request review workflow through webhook-driven processing.
+
+`Python` · `FastAPI` · `GitHub Webhooks` · `Gemini API`
+
+**[Khaleezi](https://khaleezi.com) — Production Full-Stack Application**
+
+A live e-commerce platform built and deployed for a paying client, supporting a catalog of more than 100 SKUs.
+
+- Developed the React frontend and Node.js REST APIs.
+- Implemented OTP-based authentication and Razorpay payment integration.
+- Designed product data models and order management functionality.
+- Integrated an LLM-powered product description generator using SKU-aware prompting.
+- Continue maintaining and improving the deployed application.
+
+`React` · `Node.js` · `Express.js` · `MongoDB` · `Razorpay` · `LLM APIs`
+
+---
+### Professional Experience
+
+**HCLTech — Software Development Intern**
+
+Working on Python-based infrastructure automation using Paramiko, Linux, Azure, and Kubernetes.
+
+- Developed Python automation scripts to execute remote Linux diagnostics and identify infrastructure issues.
+- Contributed to infrastructure automation use cases involving automated diagnostics and remediation workflows.
+- Incorporated human review for potentially destructive operations.
+
+**Khaleezi — Full-Stack Development**
+
+Built and maintain a production e-commerce platform for a paying client.
+
+- Worked across backend APIs, authentication, payment integration, and LLM-powered features.
+- Owned development from requirements gathering through production deployment.
 
 ---
 
-### Problem solving & DSA
 
-I practice data structures and algorithms to strengthen my problem-solving ability, analytical thinking, and understanding of algorithmic trade-offs.
+### Technical Stack
 
-**[DSA Repository](https://github.com/Dhushyanthc/DSA)** — my record of problem-solving practice and solutions.
+**Programming Languages**
 
-- Arrays, strings, hashing, and binary search
-- Recursion and backtracking
-- Trees and graphs
-- Dynamic programming
-- Heaps, priority queues, and greedy algorithms
+C++ · Go · Python · JavaScript · TypeScript · SQL
 
-My focus is on understanding why an approach works, analyzing time and space complexity, and recognizing patterns that transfer across problems.
+**Backend Engineering**
 
----
+Node.js · Express.js · FastAPI · REST APIs · Webhooks · Event-Driven Systems
 
-### Tools I reach for
+**Databases & Data Systems**
 
-**Languages**  
-C++ · Go · Python · JavaScript · SQL
+PostgreSQL · MongoDB · Redis · MySQL · ChromaDB · Pinecone
 
-**Backend & APIs**  
-Node.js · Express.js · FastAPI · REST APIs · Event-driven systems
+**AI & Machine Learning**
 
-**Databases & Caching**  
-PostgreSQL · MongoDB · Redis · MySQL
+LLMs · RAG · LangGraph · LangChain · Gemini API · XGBoost · Isolation Forest · Hybrid Search · Prompt Engineering
 
-**Frontend**  
+**Frontend Development**
+
 React · TypeScript · HTML · CSS
 
-**AI & Machine Learning**  
-LangGraph · LangChain · RAG pipelines · XGBoost · Isolation Forest · Gemini API · ChromaDB
+**Cloud & Infrastructure**
 
-**Infrastructure & Tools**  
-Docker · AWS EC2 · AWS RDS · Nginx · Git · GitHub Actions · Postman
+AWS EC2 · AWS RDS · Google Cloud Platform · Microsoft Azure · Docker · Nginx · Linux
 
-**Core Computer Science**  
-Data Structures and Algorithms · OOP · DBMS · Operating Systems · Computer Networks · Design Patterns
+**Developer Tools**
+
+Git · GitHub Actions · Postman · Jira
+
+**Computer Science Fundamentals**
+
+Data Structures and Algorithms · Object-Oriented Programming · DBMS · Operating Systems · Computer Networks · System Design
 
 ---
 
-### Research & achievements
 
-- **IEEE Publication:** Machine-learning-based astronaut health monitoring, 5th IEEE ICTBIG 2025.
+
+### Problem Solving & DSA
+
+**[DSA Repository](https://github.com/Dhushyanthc/DSA)**
+
+I practise data structures and algorithms in C++, focusing on understanding algorithmic patterns, complexity, and efficient problem-solving.
+
+- Arrays, Strings, and Hashing
+- Binary Search and Sliding Window
+- Recursion and Backtracking
+- Trees and Graphs
+- Dynamic Programming
+- Heaps, Greedy Algorithms, and Priority Queues
+
+**250+ problems solved** across LeetCode and CodeChef.
+
+---
+
+### Research & Achievements
+
+- **IEEE Publication:** Design and Development of an AI-Enabled Space Crew Health Monitoring System — 5th IEEE ICTBIG 2025.
 - **Zenith Hackathon:** Top 32 among 1,000+ teams; built an AI-native job board in a 24-hour sprint.
-- **NPTEL:** Introduction to Machine Learning — Elite certification, IIT Madras.
+- **NPTEL Elite Certification:** Introduction to Machine Learning, IIT Madras.
 - **Python:** Completed a 114-hour course through Udemy (DurgaSoft).
 
 ---
 
-### Let's connect
+### Let's Connect
 
-I'm interested in backend engineering, software development internships, full-stack development, AI engineering, system design, and interesting engineering problems.
+Interested in backend engineering, distributed systems, AI/ML engineering, LLM applications, and building reliable software systems.
 
-[LinkedIn](https://www.linkedin.com/in/dhushyanth-c-163ba1297/) · [GitHub](https://github.com/Dhushyanthc) · [Email](mailto:dhushyanthc005@gmail.com)
+<div align="center">
+
+<a href="https://www.linkedin.com/in/dhushyanth-c-163ba1297/">LinkedIn</a> ·
+<a href="https://github.com/Dhushyanthc">GitHub</a> ·
+<a href="mailto:dhushyanthc005@gmail.com">Email</a>
+
+</div>
